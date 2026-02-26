@@ -1,8 +1,14 @@
 ---
 title: "StatReasoning6"
 author: "Jake Metzger"
-format: pdf
-editor: visual
+format:
+  pdf:
+    toc: false
+    number-sections: true
+    include-in-header:
+      text: |
+        \setcounter{tocdepth}{4}
+        \setcounter{secnumdepth}{4}
 ---
 
 ------------------------------------------------------------------------
